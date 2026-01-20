@@ -1,0 +1,1 @@
+Planned small change: add contact section with phone and address in index.html and styles in style.css

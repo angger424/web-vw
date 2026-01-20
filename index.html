@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>VW Tour Borobudur</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo"><img src="img/logo.svg" alt="VW Tour Borobudur Logo"></a>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#paket">Paket</a></li>
+                <li><a href="#daftar-wisata">Daftar Wisata</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="overlay">
+            <div class="hero-box">
+                <h1>VW Tour Borobudur</h1>
+                <p class="tagline">
+                    "Jelajahi Borobudur dengan Cara Klasik yang Tak Terlupakan
+                    Pesan sekarang dan ciptakan kenangan indah bersama VW Tour Borobudur."</p>
+                <a href="#paket" class="btn">Lihat Paket Wisata</a>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="tentang" id="tentang">
+        <h2>Tentang VW Tour Borobudur</h2>
+        <div class="tentang-row">
+            <img src="img/vw1.jpg" alt="VW Tour Borobudur" class="tentang-img">
+            <div class="tentang-content">
+                <p>
+                    VW Tour Borobudur adalah penyedia layanan wisata yang menghadirkan pengalaman berkeliling kawasan Borobudur 
+                    dengan kendaraan klasik Volkswagen (VW) Safari. 
+                    Kami berkomitmen untuk memberikan perjalanan wisata yang unik, santai, dan berkesan dengan menggabungkan nuansa klasik, budaya lokal, 
+                    serta keindahan alam pedesaan Borobudur.
+                </p>
+            </div>
+        </div>
+        <div class="tentang-row reverse">
+            <img src="img/vw2.jpg" alt="VW Tour Borobudur" class="tentang-img">
+            <div class="tentang-content">
+                <p>
+                    Didukung oleh pengemudi berpengalaman dan armada VW yang terawat, kami berkomitmen memberikan pelayanan terbaik dengan mengutamakan 
+                    kenyamanan, keamanan, dan kepuasan pelanggan. Setiap rute dirancang secara khusus agar wisatawan dapat merasakan sisi Borobudur yang lebih dekat dan autentik.
+                    VW Tour Borobudur bukan sekadar transportasi wisata, tetapi sebuah pengalaman perjalanan yang meninggalkan kesan dan kenangan tak terlupakan.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="paket" id="paket">
+        <h2>Paket Wisata VW</h2>
+
+        <div class="paket-container">
+
+            <div class="card">
+                <img src="img/vw1.jpg">
+                <h3>Short Trip</h3>
+                <p class="details">2 Kunjungan UMKM + 1 Spot Foto</p>
+                <p class="details">Waktu: 2 jam | Kapasitas: maks 4 orang</p>
+                <span>Rp400.000 / VW</span>
+                <button onclick="pesan('Short Trip', 'Rp400.000')">Pesan via WhatsApp</button>
+            </div>
+
+            <div class="card">
+                <img src="img/vw2.jpg">
+                <h3>Medium Trip</h3>
+                <p class="details">3 Kunjungan UMKM + 1 Spot Foto</p>
+                <p class="details">Waktu: 3 jam | Kapasitas: maks 4 orang</p>
+                <span>Rp550.000 / VW</span>
+                <button onclick="pesan('Medium Trip', 'Rp550.000')">Pesan via WhatsApp</button>
+            </div>
+
+            <div class="card">
+                <img src="img/vw3.jpg">
+                <h3>Long Trip</h3>
+                <p class="details">4 Kunjungan UMKM + 1 Spot Foto</p>
+                <p class="details">Waktu: 4 jam | Kapasitas: maks 4 orang</p>
+                <span>Rp700.000 / VW</span>
+                <button onclick="pesan('Long Trip', 'Rp700.000')">Pesan via WhatsApp</button>
+            </div>
+
+            <div class="card">
+                <img src="img/vw3.jpg">
+                <h3>One Day Trip</h3>
+                <p class="details">5 Kunjungan UMKM + 1 Spot Foto</p>
+                <p class="details">Waktu: 8-10 jam | Kapasitas: maks 4 orang</p>
+                <span>Rp1.200.000 / VW</span>
+                <button onclick="pesan('One Day Trip', 'Rp1.200.000')">Pesan via WhatsApp</button>
+            </div>
+
+            <div class="card">
+                <img src="img/vw3.jpg">
+                <h3>Sunrise Puthuk Setumbu</h3>
+                <p class="details">Puthuk Stumbu + 1 Kunjungan + 1 Spot Foto</p>
+                <p class="details">Kapasitas: maks 4 orang</p>
+                <span>Rp600.000 / VW</span>
+                <button onclick="pesan('Sunrise Puthuk Setumbu', 'Rp600.000')">Pesan via WhatsApp</button>
+            </div>
+
+            <div class="card">
+                <img src="img/vw3.jpg">
+                <h3>Sunrise Enam Langit</h3>
+                <p class="details">Enam Langit + 1 Kunjungan + 1 Spot Foto</p>
+                <p class="details">Kapasitas: maks 4 orang</p>
+                <span>Rp650.000 / VW</span>
+                <button onclick="pesan('Sunrise Enam Langit', 'Rp.650.000')">Pesan via WhatsApp</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="daftar-wisata" id="daftar-wisata">
+        <h2>Daftar Wisata</h2>
+
+        <div class="daftar-container">
+            <div class="card">
+                <h3>Puthuk Setumbu</h3>
+                <img src="img/punthuk-stumbu.jpg" class="gallery-img" data-title="Puthuk Setumbu">
+            </div>
+
+            <div class="card">
+                <h3>Gereja Ayam</h3>
+                <img src="img/gereja-ayam.jpg" class="gallery-img" data-title="Gereja Ayam">
+            </div>
+
+            <div class="card">
+                <h3>Enam Langit</h3>
+                <img src="img/enam-langit.jpg" class="gallery-img" data-title="Enam Langit">
+            </div>
+
+            <div class="card">
+                <h3>Candi Borobudur</h3>
+                <img src="img/candi-bdr.jpg" class="gallery-img" data-title="Candi Borobudur">
+            </div>
+                <div class="card">
+                <h3>Candi Pawon</h3>
+                <img src="img/candi-pawon.jpg" class="gallery-img" data-title="Candi Pawon">
+            </div>
+                <div class="card">
+                <h3>Candi Mendut</h3>
+                <img src="img/candi-mendut.jpg" class="gallery-img" data-title="Candi Mendut">
+            </div>
+                <div class="card">
+                <h3>Rumah Jamur</h3>
+                <img src="img/rumah-jmr.jpg" class="gallery-img" data-title="Rumah Jamur">
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="kontak" id="kontak">
+        <h2>Kontak Kami</h2>
+
+        <div class="kontak-wrapper">
+            <!-- Info Kontak -->
+            <div class="kontak-info">
+                <h3>VW Tour Borobudur</h3>
+                <p>📍 Borobudur, Magelang, Jawa Tengah</p>
+                <p>📞 WhatsApp: 0859-4668-7556
+                </p>
+                <p>✉️ Email: vwtourborobudur@gmail.com</p>
+                <!-- <button onclick="pesan ()">Chat Admin</button> -->
+                <a class="btn-wa" href="https://wa.me/6285946687556" target="_blank">
+                    Chat via WhatsApp
+                </a>
+            </div>
+
+            <!-- Google Maps -->
+            <div class="kontak-map">
+                <iframe 
+                    src="https://www.google.com/maps?q=Borobudur&output=embed"
+                    allowfullscreen=""
+                    loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+
+    <footer>
+        <div class="copyright">
+            <p>
+                © <span id="year"></span> VW Tour Borobudur. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <div class="lightbox" id="lightbox">
+        <span class="close">&times;</span>
+
+        <img id="lightboxImg">
+        <div id="lightboxTitle"></div>
+
+        <button class="nav prev">&#10094;</button>
+        <button class="nav next">&#10095;</button>
+    </div>
+</body>
+</html>
